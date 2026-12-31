@@ -5,3 +5,6 @@ All solved problems organized by pattern/category.
 
 ## Two Pointers
 - [Move Zeroes](./LeetCode/Easy/Move%20Zeroes) - *Easy*
+
+## Graphs
+- [Find Center of Star Graph](./LeetCode/Easy/Find%20Center%20of%20Star%20Graph) - *Easy*
